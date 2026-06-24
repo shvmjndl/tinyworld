@@ -1,0 +1,10 @@
+torch>=2.2.0
+torchvision>=0.17.0
+diffusers>=0.32.0
+transformers>=4.45.0
+accelerate>=1.0.0
+pillow>=10.0.0
+pyyaml>=6.0
+tqdm>=4.66.0
+imageio>=2.34.0
+matplotlib>=3.8.0

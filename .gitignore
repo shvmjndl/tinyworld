@@ -1,0 +1,19 @@
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.ruff_cache/
+.pytest_cache/
+
+runs/
+*.pt
+*.gif
+*.mp4
+
+data/
+.DS_Store
+
+# Hugging Face / torch caches (optional local overrides)
+# .cache/

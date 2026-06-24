@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tinyworld"
+version = "0.1.0"
+description = "Latent video world models: VAE + spatiotemporal transformer"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+  "torch>=2.2.0",
+  "torchvision>=0.17.0",
+  "diffusers>=0.32.0",
+  "transformers>=4.45.0",
+  "accelerate>=1.0.0",
+  "pillow>=10.0.0",
+  "pyyaml>=6.0",
+  "tqdm>=4.66.0",
+  "imageio>=2.34.0",
+  "matplotlib>=3.8.0",
+]
+
+[project.optional-dependencies]
+pusht = [
+  "gymnasium>=0.29.0",
+  "gym-pusht>=0.1.0",
+  "pymunk>=6.6.0,<7",
+  "pygame>=2.5.0",
+]
+
+[project.scripts]
+tinyworld-train = "tinyworld.train:main"
+tinyworld-rollout = "tinyworld.rollout:main"
+tinyworld-eval = "tinyworld.eval:main"
+tinyworld-create-test-clips = "tinyworld.create_test_clips:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
